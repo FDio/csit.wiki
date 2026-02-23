@@ -1,4 +1,4 @@
-# Meeting Details
+# CSIT meeting
 
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
