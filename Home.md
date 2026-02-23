@@ -26,7 +26,7 @@ Or Telephone:
 
 Issues connecting to the meeting?  Contact: Maciek Konstantynowicz <mkonstan@cisco.com>.
 
-### IRC
+## IRC
 * #fdio-meeting room on https://libera.chat/
   * More info: https://lists.fd.io/g/csit-dev/message/4345
   * Web-based IRC client: https://web.libera.chat/
@@ -73,10 +73,3 @@ The next CSIT meeting is scheduled for '''Tuesday''' 10-Feb 15:00-16:00 London t
     * [teamup Event calendar and Zoom links](https://teamup.com/ksgw6qzqcmg9zbzsfq)
 17. #topic Housekeeping
 18. #endmeeting
-
-
-Current status of rls testing:
-
-[rls2602-2026-02-17.xlsx](https://github.com/user-attachments/files/25411830/rls2602-2026-02-17.xlsx)
-
-
