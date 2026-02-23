@@ -73,3 +73,7 @@ The next CSIT meeting is scheduled for '''Tuesday''' 10-Feb 15:00-16:00 London t
     * [teamup Event calendar and Zoom links](https://teamup.com/ksgw6qzqcmg9zbzsfq)
 17. #topic Housekeeping
 18. #endmeeting
+
+## Meeting Minutes
+
+
