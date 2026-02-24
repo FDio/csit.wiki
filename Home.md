@@ -1,5 +1,7 @@
 # CSIT meeting
 
+**The next CSIT meeting is scheduled for Tuesday 3-Mar 2026 15:00-16:00 London time / 07:00-08:00 PST.**
+
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
 
@@ -9,8 +11,7 @@ If DST in Europe: 07:00 PDT, 10:00 EDT, 14:00 UTC, 15:00 UK/BST, 16:00 CEST, 17:
 
 If no DST in Europe and DST in US: 08:00 PDT, 11:00 EDT, 15:00 UTC, 15:00 UK/GMT, 16:00 CET, 17:00 Israel Std Time, 20:30 India Std Time, 23:00 China Std Time.
 
-```
-Topic: FD.io CSIT Project Meeting
+## How to join FD.io CSIT Project Meeting
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09
 
@@ -22,7 +23,6 @@ Or Telephone:
     +1 877 369 0926 (US Toll Free)
     Meeting ID: 530 118 5804
     International numbers available: https://zoom.us/zoomconference?m=ppBOQMQTVxGYmbxNsVemC6KNo8eX2ptF
-```
 
 Issues connecting to the meeting?  Contact: Maciek Konstantynowicz <mkonstan@cisco.com>.
 
@@ -33,7 +33,7 @@ Issues connecting to the meeting?  Contact: Maciek Konstantynowicz <mkonstan@cis
 
 ## Agenda
 
-The next CSIT meeting is scheduled for '''Tuesday''' 24-Feb 15:00-16:00 London time / 07:00-08:00 PST. Proposed topics:
+Proposed topics:
 
 1. #startmeeting "FD.io CSIT Project Meeting"
 2. #chair dwallacelf Kai98 vrpolak mackonstan tifrank
@@ -74,6 +74,10 @@ The next CSIT meeting is scheduled for '''Tuesday''' 24-Feb 15:00-16:00 London t
 17. #endmeeting
 
 ## Meeting Minutes
+
+### 22026-02-24
+
+
 
 ### 2026-02-17
 
