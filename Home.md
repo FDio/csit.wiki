@@ -33,7 +33,7 @@ Issues connecting to the meeting?  Contact: Maciek Konstantynowicz <mkonstan@cis
 
 ## Agenda
 
-The next CSIT meeting is scheduled for '''Tuesday''' 10-Feb 15:00-16:00 London time / 07:00-08:00 PST. Proposed topics:
+The next CSIT meeting is scheduled for '''Tuesday''' 24-Feb 15:00-16:00 London time / 07:00-08:00 PST. Proposed topics:
 
 1. #startmeeting "FD.io CSIT Project Meeting"
 2. #chair dwallacelf Kai98 vrpolak mackonstan tifrank
