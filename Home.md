@@ -75,7 +75,7 @@ Proposed topics:
 
 ## Meeting Minutes
 
-### 22026-02-24
+### 2026-02-24
 
 
 
