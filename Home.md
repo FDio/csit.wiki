@@ -47,32 +47,31 @@ The next CSIT meeting is scheduled for '''Tuesday''' 24-Feb 15:00-16:00 London t
 8. #topic New tests
    * #topic k8s cni - calico-vpp
    * #topic sfdp baseline tests
-9. [#topic CSIT-2510 release](https://wiki.fd.io/view/CSIT/csit2510_plan)
-10. [#topic CSIT-2602 plan](https://wiki.fd.io/view/CSIT/csit2602_plan)
-11 #topic Physical Infrastructure
+9. [#topic CSIT-2602 plan](https://wiki.fd.io/view/CSIT/csit2602_plan)
+10. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, Intel SNR/ICXD, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
    * Lab extension points
    * Lab equipment decommissioning
-12. #topic Virtual Infrastructure, CI/CD
+11. #topic Virtual Infrastructure, CI/CD
     * LFN FD.io CI/CD systems.
     * Jenkins -> Github Actions migration
-13. #topic Environment, Framework
+12. #topic Environment, Framework
     * TRex + e810 DPDK compatibility => moving to TRex v3.07 supporting e810.
     * VPP API tracking.
-14. #topic Trending and Test Failures
+13. #topic Trending and Test Failures
     * [CSIT Test Failures Tracking Wiki](https://wiki.fd.io/view/CSIT/TestFailuresTracking)
     * [CSIT Performance Dashboard](http://csit.fd.io/)
       * [Performance Trending](http://csit.fd.io/trending/)
       * [Per Release Performance](http://csit.fd.io/report/)
       * [Test Job Statistics](http://csit.fd.io/stats/)
       * [Failures and Anomalies](http://csit.fd.io/news/)
-15. #topic Analytics, Presentation. 
-16. #topic Fd.io Events
+14. #topic Analytics, Presentation. 
+15. #topic Fd.io Events
     * https://fosdem.org/2026/ 31jan - 1feb 2026
     * [teamup Event calendar and Zoom links](https://teamup.com/ksgw6qzqcmg9zbzsfq)
-17. #topic Housekeeping
-18. #endmeeting
+16. #topic Housekeeping
+17. #endmeeting
 
 ## Meeting Minutes
 
