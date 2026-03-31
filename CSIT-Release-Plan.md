@@ -1,3 +1,22 @@
+# CSIT rls2606
+
+## Introduction
+
+This page tracks release information for FD.io CSIT-2606. It should be updated regularly by hand. Real-time information is available in FD.io CSIT code repository and auto-generated docs.
+
+## Release Milestones
+
+**Milestone** | **Date** | **Deliverables**
+--------------|----------|-----------------
+RC1 | 2026-05-20 | Code complete. Pull first release branch. Only bug fixes, infra changes and framework optimizations are accepted in release branch. Date aligned with [https://wiki.fd.io/view/Projects/vpp/Release_Plans/Release_Plan_26.06#Release_Milestones VPP RC1]. Start dry-runs to identify CSIT gaps on less frequently run tests.
+RC2 | 2026-06-10 (RC1+21) | Dry-run testing begins of VPP RC2, performance and functional. Date aligned with [https://wiki.fd.io/view/Projects/vpp/Release_Plans/Release_Plan_26.06#Release_Milestones VPP RC2].
+CSIT Release | 2026-06-24 (RC2+14) | CSIT release complete. VPP release testing starts. Date aligned with [https://wiki.fd.io/view/Projects/vpp/Release_Plans/Release_Plan_26.06#Release_Milestones VPP Formal Release]. Only critical changes (as they usually require re-starting release testing) or changes not affecting results (such as documentation improvements) are accepted in release branch. Release testing also includes testing previous VPP version with new CSIT code, needed for comparison tables.
+Report Publish | 2026-07-08 (Rls+14) | CSIT report published for VPP release. On master branch, start replacing (or dropping support for) APIs deprecated in the newly released VPP version (as we do not need to run the previous VPP version with newest CSIT code from now on).
+
+## Release Tracking
+
+
+
 # CSIT rls2602
 
 ## Introduction
