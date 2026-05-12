@@ -47,7 +47,7 @@ Proposed topics:
 8. #topic New tests
    * #topic k8s cni - calico-vpp
    * #topic sfdp baseline tests
-9. [#topic CSIT-2602 plan](https://wiki.fd.io/view/CSIT/csit2602_plan)
+9. [#topic CSIT-2606 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2606)
 10. #topic Hands-Free Releasing
 11. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, Intel SNR/ICXD, AMD Zen2.
