@@ -72,6 +72,8 @@ Proposed topics:
     * https://fosdem.org/2026/ 31jan - 1feb 2026
     * [teamup Event calendar and Zoom links](https://teamup.com/ksgw6qzqcmg9zbzsfq)
 17. #topic Housekeeping
+    * Current backup of https://github.com/FDio/csit/wiki is apparently in https://lf-networking.atlassian.net/wiki/spaces/FDio/pages/909475855/CSIT
+    * Maciek, Tibor - will work (load-share) to verify ALL of https://github.com/FDio/csit/wiki is backed up in [fd.io](https://fd.io/) confluence. and we will also is back it up in another place for archiving. will notify community once this is accomplished and confirmed all-clear.
 18. #endmeeting
 
 ## Meeting Minutes
