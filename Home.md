@@ -29,7 +29,7 @@ Issues connecting to the meeting?  Contact: Maciek Konstantynowicz <mkonstan@cis
 ## IRC
 * #fdio-meeting room on https://libera.chat/
   * More info: https://lists.fd.io/g/csit-dev/message/4345
-  * Web-based IRC client: https://web.libera.chat/
+  * Web-based IRC client: https://web.libera.chat/gamja
 
 ## Agenda
 
