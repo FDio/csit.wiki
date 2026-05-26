@@ -1,6 +1,6 @@
 # CSIT meeting
 
-**The next CSIT meeting is scheduled for Tuesday 19-May 2026 15:00-16:00 London time / 07:00-08:00 PST.**
+**The next CSIT meeting is scheduled for Tuesday 26-May 2026 15:00-16:00 London time / 07:00-08:00 PST.**
 
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
@@ -87,14 +87,10 @@ Proposed topics:
 
 ### 2026-05-12
 
-[15:38:27] <collab-meetbot`> Minutes:        http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.html
-[15:38:27] <collab-meetbot`> Meeting ended Tue May 12 14:38:27 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
-
-https://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.html
-
-https://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.txt
-
-https://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.log.html
+* Meeting ended Tue May 12 14:38:27 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
+* Minutes:        http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.html
+* Minutes (text): https://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.txt
+* Log:            https://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-05-12-14.01.log.html
 
 ### 2026-04-21
 
