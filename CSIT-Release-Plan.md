@@ -15,7 +15,7 @@ Report Publish | 2026-07-08 (Rls+14) | CSIT report published for VPP release. On
 
 ## Release Tracking
 
-[rls2606-rc1-2026-05-27.xlsx](https://github.com/user-attachments/files/28294306/rls2606-rc1-2026-05-27.xlsx)
+[rls2606-rc1-2026-06-01.xlsx](https://github.com/user-attachments/files/28457421/rls2606-rc1-2026-06-01.xlsx)
 
 # CSIT rls2602
 
