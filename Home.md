@@ -45,18 +45,16 @@ Proposed topics:
    * #topic HW accelerators
      * Wireguardhw [has](https://github.com/FDio/csit/issues/4090) [issues](https://github.com/FDio/csit/issues/4045), they look related to pure VPP code (at least not to drivers alone).
 8. #topic New tests
-   * #topic k8s cni - calico-vpp
    * #topic sfdp baseline tests
 9. #topic [CSIT-2606 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2606)
 10. #topic [Hands-Free Releasing](https://csit.fd.io/cdocs/overview/csit/hfr/#hands-free-releasing---top-level-view)
 11. #topic Physical Infrastructure
-   * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, Intel SNR/ICXD, AMD Zen2.
+   * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
    * Lab extension points
    * Lab equipment decommissioning
 12. #topic Virtual Infrastructure, CI/CD
     * LFN FD.io CI/CD systems.
-    * Jenkins -> Github Actions migration
 13. #topic Environment, Framework
     * TRex + e810 DPDK compatibility => moving to TRex v3.07 supporting e810.
     * VPP API tracking.
@@ -69,8 +67,6 @@ Proposed topics:
       * [Failures and Anomalies](http://csit.fd.io/news/)
 15. #topic Analytics, Presentation. 
 16. #topic Fd.io Events
-    * https://fosdem.org/2026/ 31jan - 1feb 2026
-    * [teamup Event calendar and Zoom links](https://teamup.com/ksgw6qzqcmg9zbzsfq)
 17. #topic Housekeeping
     * Current backup of https://github.com/FDio/csit/wiki is apparently in https://lf-networking.atlassian.net/wiki/spaces/FDio/pages/909475855/CSIT
     * Maciek, Tibor - will work (load-share) to verify ALL of https://github.com/FDio/csit/wiki is backed up in [fd.io](https://fd.io/) confluence. and we will also is back it up in another place for archiving. will notify community once this is accomplished and confirmed all-clear.
