@@ -47,7 +47,7 @@ Proposed topics:
 8. #topic New tests
    * #topic sfdp baseline tests
 9. #topic [CSIT-2606 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2606)
-10. #topic [Hands-Free Releasing](https://csit.fd.io/cdocs/overview/csit/hfr/#hands-free-releasing---top-level-view)
+10. #topic
 11. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
