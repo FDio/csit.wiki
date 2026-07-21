@@ -46,7 +46,7 @@ Proposed topics:
      * Wireguardhw [has](https://github.com/FDio/csit/issues/4090) [issues](https://github.com/FDio/csit/issues/4045), they look related to pure VPP code (at least not to drivers alone).
 8. #topic New tests
    * #topic sfdp baseline tests
-9. #topic [CSIT-2606 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2606)
+9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
 10. #topic CSIT-2606 RCAs
 11. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
