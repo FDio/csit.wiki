@@ -48,7 +48,7 @@ Report Publish | 2026-07-08 (Rls+14) | CSIT report published for VPP release. On
 
 ## rls2606 vs rls2602
 
-[comparison_2602_to_2606.xlsx](https://github.com/user-attachments/files/30084243/comparison_2602_to_2606.xlsx)
+[comparison_2602_to_2606.xlsx](https://github.com/user-attachments/files/30420380/comparison_2602_to_2606.xlsx)
 
 # CSIT rls2602
 
