@@ -53,7 +53,10 @@ Proposed topics:
    * [csit-4164](https://github.com/FDio/csit/issues/4164) ocassional crypto error in swasync tests
 8. #topic New tests
 9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
-10. #topic CSIT-2606 [RCAs](https://gerrit.fd.io/r/c/csit/+/46363)
+10. #topic CSIT-2606 [RCAs](https://gerrit.fd.io/r/c/csit/+/46363) regressions:
+   * [csit-4165](https://github.com/FDio/csit/issues/4165) tighter throttling in AWS
+   * [csit-4168](https://github.com/FDio/csit/issues/4168) ip6 regressions related to platform builds
+   * [csit-4169](https://github.com/FDio/csit/issues/4169) aes128nullgmac regression in March
 11. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
