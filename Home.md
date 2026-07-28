@@ -1,6 +1,6 @@
 # CSIT meeting
 
-**The next CSIT meeting is scheduled for Tuesday 28-Jul 2026 15:00-16:00 London time / 07:00-08:00 PST.**
+**The next CSIT meeting is scheduled for Tuesday 05-Aug 2026 15:00-16:00 London time / 07:00-08:00 PST.**
 
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
