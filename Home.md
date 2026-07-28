@@ -41,13 +41,19 @@ Proposed topics:
 4. #topic VPP update
 5. #topic TSC update
 6. #topic Other LFN Projects updates
-7. VPP and CSIT (not so hot) items
-   * #topic HW accelerators
-     * Wireguardhw [has](https://github.com/FDio/csit/issues/4090) [issues](https://github.com/FDio/csit/issues/4045), they look related to pure VPP code (at least not to drivers alone).
+7. Selected VPP and CSIT items
+   * [vpp-3693](https://github.com/FDio/vpp/issues/3693) SFDP does not implement any Conntrack TIME-WAIT Timeout
+   * [vpp-3731](https://github.com/FDio/vpp/issues/3731) SFDP: Possible worker deadlock when killing sessions
+   * [csit-3968](https://github.com/FDio/csit/issues/3968) 3n: Wireguard SW tests with 100 and more tunnels are failing PDR criteria
+   * [csit-4020](https://github.com/FDio/csit/issues/4020) 3n-alt: High scale ipsec policy tests may crash VPP
+   * [csit-4045](https://github.com/FDio/csit/issues/4045) 3nb-spr, 3n-snr: Wireguardhw tests are likely to crash
+   * [csit-4090](https://github.com/FDio/csit/issues/4090) crypto engine error in 1tnl wireguardhw test
+   * [csit-4160](https://github.com/FDio/csit/issues/4160) 3n-oct: large losses due to no free tx slots
+   * [csit-4161](https://github.com/FDio/csit/issues/4161) gtpu_offload_rx PAPI call started to fail
+   * [csit-4164](https://github.com/FDio/csit/issues/4164) ocassional crypto error in swasync tests
 8. #topic New tests
-   * #topic sfdp baseline tests
 9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
-10. #topic CSIT-2606 RCAs
+10. #topic CSIT-2606 [RCAs](https://gerrit.fd.io/r/c/csit/+/46363)
 11. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
