@@ -42,44 +42,34 @@ Proposed topics:
 5. #topic TSC update
 6. #topic Other LFN Projects updates
 7. Selected VPP and CSIT items:
-   * [vpp-3693](https://github.com/FDio/vpp/issues/3693) SFDP does not implement any Conntrack TIME-WAIT Timeout
-   * [vpp-3731](https://github.com/FDio/vpp/issues/3731) SFDP: Possible worker deadlock when killing sessions
-   * [csit-3968](https://github.com/FDio/csit/issues/3968) 3n: Wireguard SW tests with 100 and more tunnels are failing PDR criteria
-   * [csit-4020](https://github.com/FDio/csit/issues/4020) 3n-alt: High scale ipsec policy tests may crash VPP
-   * [csit-4045](https://github.com/FDio/csit/issues/4045) 3nb-spr, 3n-snr: Wireguardhw tests are likely to crash
-   * [csit-4090](https://github.com/FDio/csit/issues/4090) crypto engine error in 1tnl wireguardhw test
-   * [csit-4160](https://github.com/FDio/csit/issues/4160) 3n-oct: large losses due to no free tx slots
-   * [csit-4161](https://github.com/FDio/csit/issues/4161) gtpu_offload_rx PAPI call started to fail
-   * [csit-4164](https://github.com/FDio/csit/issues/4164) ocassional crypto error in swasync tests
+    * DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433) to 26.07 still -1 due to e810 regression.
+    * Some [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits) but still far from recognizing true mechanism.
 8. #topic New tests
+    * SFDP NAT.
 9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
-10. #topic CSIT-2606 [RCAs](https://gerrit.fd.io/r/c/csit/+/46363) regressions:
-    * [csit-4165](https://github.com/FDio/csit/issues/4165) tighter throttling in AWS
-    * [csit-4168](https://github.com/FDio/csit/issues/4168) ip6 regressions related to platform builds
-    * [csit-4169](https://github.com/FDio/csit/issues/4169) aes128nullgmac regression in March
-11. #topic Physical Infrastructure
+10. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
    * Lab extension points
    * Lab equipment decommissioning
-12. #topic Virtual Infrastructure, CI/CD
+11. #topic Virtual Infrastructure, CI/CD
     * LFN FD.io CI/CD systems.
-13. #topic Environment, Framework
+12. #topic Environment, Framework
     * TRex + e810 DPDK compatibility => moving to TRex v3.07 supporting e810.
     * VPP API tracking.
-14. #topic Trending and Test Failures
+13. #topic Trending and Test Failures
     * [CSIT Test Failures Tracking Wiki](https://wiki.fd.io/view/CSIT/TestFailuresTracking)
     * [CSIT Performance Dashboard](http://csit.fd.io/)
       * [Performance Trending](http://csit.fd.io/trending/)
       * [Per Release Performance](http://csit.fd.io/report/)
       * [Test Job Statistics](http://csit.fd.io/stats/)
       * [Failures and Anomalies](http://csit.fd.io/news/)
-15. #topic Analytics, Presentation. 
-16. #topic Fd.io Events
-17. #topic Housekeeping
+14. #topic Analytics, Presentation. 
+15. #topic Fd.io Events
+16. #topic Housekeeping
     * Current backup of https://github.com/FDio/csit/wiki is apparently in https://lf-networking.atlassian.net/wiki/spaces/FDio/pages/909475855/CSIT
     * Maciek, Tibor - will work (load-share) to verify ALL of https://github.com/FDio/csit/wiki is backed up in [fd.io](https://fd.io/) confluence. and we will also is back it up in another place for archiving. will notify community once this is accomplished and confirmed all-clear.
-18. #endmeeting
+17. #endmeeting
 
 ## Meeting Minutes
 
