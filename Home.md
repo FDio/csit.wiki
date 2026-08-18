@@ -1,6 +1,6 @@
 # CSIT meeting
 
-**The next CSIT meeting is scheduled for Tuesday 18-Aug 2026 15:00-16:00 London time / 07:00-08:00 PST.**
+**The next CSIT meeting is scheduled for Tuesday 25-Aug 2026 15:00-16:00 London time / 07:00-08:00 PST.**
 
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
@@ -72,6 +72,14 @@ Proposed topics:
 17. #endmeeting
 
 ## Meeting Minutes
+
+### 2026-08-18
+
+[15:19:36](irc:///%23fdio-meeting?msgid=11787062776659004392068AA1BHZI2ZkaW8tbWVldGluZw) <[collab-meetbot](irc:///collab-meetbot)> Meeting ended Tue Aug 18 14:19:36 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
+[15:19:36](irc:///%23fdio-meeting?msgid=11787062776659004393068AA1BHZI2ZkaW8tbWVldGluZw) <[collab-meetbot](irc:///collab-meetbot)> Minutes:        http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-08-18-13.59.html
+[15:19:36](irc:///%23fdio-meeting?msgid=11787062776659004394068AA1BHZI2ZkaW8tbWVldGluZw) <[collab-meetbot](irc:///collab-meetbot)> Minutes (text): http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-08-18-13.59.txt
+[15:19:36](irc:///%23fdio-meeting?msgid=11787062776659004395068AA1BHZI2ZkaW8tbWVldGluZw) <[collab-meetbot](irc:///collab-meetbot)> Log:            http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-08-18-13.59.log.html
+[15:34:30](irc:///%23fdio-meeting?timestamp=2026-08-18T14%3A34%3A30.150Z) [dwallacelf](irc:///dwallacelf) has quit
 
 ### 2026-08-11
 
