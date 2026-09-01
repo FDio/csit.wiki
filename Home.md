@@ -1,6 +1,6 @@
 # CSIT meeting
 
-**The next CSIT meeting is scheduled for Tuesday 01-Sep 2026 15:00-16:00 London time / 07:00-08:00 Pacific Time.**
+**The next CSIT meeting is scheduled for Tuesday 08-Sep 2026 15:00-16:00 London time / 07:00-08:00 Pacific Time.**
 
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
@@ -42,7 +42,8 @@ Proposed topics:
 5. #topic TSC update
 6. #topic Other LFN Projects updates
 7. Selected VPP and CSIT items:
-    * DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433) to 26.07 still -1 due to e810 regression.
+    * DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433) to 26.07 merged
+      * after [external dpdk patch](https://gerrit.fd.io/r/c/vpp/+/46523) applied
     * Some [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits) but still far from recognizing true mechanism.
 8. #topic New tests
     * SFDP NAT.
@@ -72,6 +73,13 @@ Proposed topics:
 17. #endmeeting
 
 ## Meeting Minutes
+
+### 2026-09-01
+
+* Meeting ended Tue Aug 25 14:32:02 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
+* Minutes:        http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-09-01-14.00.html
+* Minutes (text): http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-09-01-14.00.txt
+* Log:            http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-09-01-14.00.log.html
 
 ### 2026-08-25
 
