@@ -42,9 +42,12 @@ Proposed topics:
 5. #topic TSC update
 6. #topic Other LFN Projects updates
 7. Selected VPP and CSIT items:
-    * DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433) to 26.07 merged
-      * after [external dpdk patch](https://gerrit.fd.io/r/c/vpp/+/46523) applied
-    * Some [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits) but still far from recognizing true mechanism.
+    * QAT no traffic after DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433): Quick [ticket](https://github.com/FDio/vpp/issues/3740) with fidings so far.
+    * OpenSSL [bump](https://gerrit.fd.io/r/c/vpp/+/46462) introduced an ipsec HW [regression](https://csit.fd.io/trending/#eNrtVctOwzAQ_JpwQRvZSUzKoYeW_Ady7W1jESfGa6jC15PHwcmhEiDxUMXFjx2vZ7yjlSl0Hh8Jm20i9km5T7LS6GFI8t3tML06B3kLaD1wxk6YOY4bztQzaKefQPnehQ644JsDcAUYauMK4whVEdqmPkvqWwVD7CAJwbQBJFIm7k7KgvV-JMoeRiL9ElasEXF1H5HLWmKC9ChjxiwxogFpwfQZwfGOo5cWybxhvGgqQTyhhqouQLXmD71boKs61F2UJ0Y3OEtzlgqeFiyeisFsDIoqKasJ-lEDnf43cHqg_n4DyR__TAde0HL9HXj_i159sdmuzquPNtvCK1HdtJ230w83rKnuzhC8kQ1t56x5Mye8A2ma-UA) on 3n-srf.
+    * 3n-oct suffered from PDR [issue](https://github.com/FDio/csit/issues/4160), but after recent merges it [stopped](https://csit.fd.io/trending/#eNrlUMsOwiAQ_Bq8mG2gFevFg7X_YbBdbZO2EECNfr2gJisHEw_ePPCc2ZndcV5b3Dkc1kxWrKxYXvZt2FixmYfjbAwUE-jGg-D8iLkRii-L-IF6gt4sYLnYg2gAfRdfYe2VQxitjSr5Nqq0J59IEmK6KyGfjahAWVRUEdwI8ujebNJ-iHWwakTX35CoYQLCm5AHQaJJ9f3VvKHJkJ0mexlzFDwreCZFtlrFf1mzsn5wf5eyaf8g5WTI71KW9WzSdlw_KfGqhlczAXKdvoC3vRrcgyHrOykvzfU) working entirely.
+    * https://github.com/FDio/vpp/issues/3739 (default behavior of startup conf affecting platform builds with hugepages). E-mail or VPP semimonthly (probably both) to discuss a [fix](https://gerrit.fd.io/r/c/vpp/+/46703).
+    * RDMA-core now works on VPP side, CSIT needs to update jobspecs for CX6/7.
+    * No further [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits).
 8. #topic New tests
     * SFDP NAT.
 9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
