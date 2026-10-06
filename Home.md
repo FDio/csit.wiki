@@ -78,6 +78,13 @@ Proposed topics:
 
 ## Meeting Minutes
 
+### 2026-10-06
+
+* Meeting ended Tue Oct  6 14:23:28 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
+* Minutes:        http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-10-06-14.02.html
+* Minutes (text): http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-10-06-14.02.txt
+* Log:            http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-10-06-14.02.log.html
+
 ### 2026-09-29
 
 * Meeting ended Tue Sep 29 14:24:05 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
