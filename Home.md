@@ -43,12 +43,14 @@ Proposed topics:
 6. #topic Other LFN Projects updates
 7. Selected VPP and CSIT items:
     * QAT no traffic after DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433): Quick [ticket](https://github.com/FDio/vpp/issues/3740) with findings so far.
-    * 3n-oct fixed before.
-    * https://github.com/FDio/vpp/issues/3739 (default behavior of startup conf affecting platform builds with hugepages). Andrew says Damjan has to decide.
+      [Fix](https://gerrit.fd.io/r/c/vpp/+/46976) found in build system.
+    * 3n-oct fixed before, but then broke again (interfaces not detected). Bisect blames visibility [change](https://gerrit.fd.io/r/c/vpp/+/46573), investigating.
+    * https://github.com/FDio/vpp/issues/3739 (default behavior of startup.conf affecting platform builds with hugepages). Andrew says Damjan has to decide. CSIT [workaround](https://gerrit.fd.io/r/c/csit/+/46985) is prepared, so far no downsides.
     * RDMA-core now works on VPP side, CSIT jobspecs updated for CX6/7.
+    * Before that, something made RDMA-core scaling on 2n0zn2 even [worse](https://csit.fd.io/trending/#eNrlls9ugzAMxp8mu0xGxCVw6mEd7zGlkC5o_ImSjNE-fQMcDJp2mbqpohdC8vmz49_BivOdVW9O1XsmDiw7MMyqMnzY7uU5LL0xgC1cWgQex-8KDS8GIVIJtmwk1AhpcgRegPI67Iz0hYbG2jEDvo4Zyk-_SkeK0WdSfi5CBmmVJEeNpHjlFlUWd6GQk5WNctVFUVy4OulF4EASL9bJ_dks1FWDuqPaYuTH42gXR4JHaTyei5xl-RT7S7q4Obp4R3STzdFN_psuiqnvYeiDH2R_uv1c-FbiMabCuu3SlB9_jXas8ehscWts8X7YJltje_NpK_KntrPN9B4L_053X-BtJWu3n13zZjZcAUn9iHs), investigating.
     * No further [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits).
 8. #topic New tests
-    * SFDP NAT almost ready, needs verify after last edits and a jobspec change.
+    * SFDP NAT merged, including jobspec change, but only in master for now, in case job durations are not stable.
 9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
 10. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
