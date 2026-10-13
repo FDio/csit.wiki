@@ -42,15 +42,16 @@ Proposed topics:
 5. #topic TSC update
 6. #topic Other LFN Projects updates
 7. Selected VPP and CSIT items:
-    * QAT no traffic after DPDK [bump](https://gerrit.fd.io/r/c/vpp/+/46433): Quick [ticket](https://github.com/FDio/vpp/issues/3740) with findings so far.
-      [Fix](https://gerrit.fd.io/r/c/vpp/+/46976) found in build system.
-    * 3n-oct fixed before, but then broke again (interfaces not detected). Bisect blames visibility [change](https://gerrit.fd.io/r/c/vpp/+/46573), investigating.
-    * https://github.com/FDio/vpp/issues/3739 (default behavior of startup.conf affecting platform builds with hugepages). Andrew says Damjan has to decide. CSIT [workaround](https://gerrit.fd.io/r/c/csit/+/46985) is prepared, so far no downsides.
-    * RDMA-core now works on VPP side, CSIT jobspecs updated for CX6/7.
-    * Before that, something made RDMA-core scaling on 2n-zn2 even [worse](https://csit.fd.io/trending/#eNrlls9ugzAMxp8mu0xGxCVw6mEd7zGlkC5o_ImSjNE-fQMcDJp2mbqpohdC8vmz49_BivOdVW9O1XsmDiw7MMyqMnzY7uU5LL0xgC1cWgQex-8KDS8GIVIJtmwk1AhpcgRegPI67Iz0hYbG2jEDvo4Zyk-_SkeK0WdSfi5CBmmVJEeNpHjlFlUWd6GQk5WNctVFUVy4OulF4EASL9bJ_dks1FWDuqPaYuTH42gXR4JHaTyei5xl-RT7S7q4Obp4R3STzdFN_psuiqnvYeiDH2R_uv1c-FbiMabCuu3SlB9_jXas8ehscWts8X7YJltje_NpK_KntrPN9B4L_053X-BtJWu3n13zZjZcAUn9iHs), investigating.
+    * QAT fixed.
+    * 3n-oct fixed twice, only a cabling issue remains.
+    * Buffer layout fixed on CSIT side.
+    * RDMA-core CSIT jobspecs updated for CX6/7, CX5 regression on 2n-zn2 will probably need a VPP API change next cycle.
+    * Summary e-mail: https://lists.fd.io/g/csit-dev/topic/121389512?msg=4908#msg4908
+    * Remaining testbeds to be switched to platform builds in https://gerrit.fd.io/r/c/csit/+/47035
+    ** For 3n-srf it will probably mean a slight regression, not a big enough blocker for RC2.
     * No further [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits).
 8. #topic New tests
-    * SFDP NAT merged, including jobspec change, but only in master for now, in case job durations are not stable.
+    * SFDP NAT merged, including jobspec change, first results in trending this week.
 9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
 10. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
