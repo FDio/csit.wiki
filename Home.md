@@ -44,8 +44,8 @@ Proposed topics:
 7. Selected VPP and CSIT items:
     * 3n-oct the cabling issue remains.
     * RDMA-core CX5 regression on 2n-zn2 will probably need a VPP API change in 2702 cycle.
-    * Ipsec swasync got [broken]() late September.
-    * 3n-gnr anomalies probably explained by native crypto not used on generic.
+    * Ipsec swasync got [broken](https://csit.fd.io/trending/#eNrtmM1qhDAQgJ_GXsqIGrN66aFb36Nk43QN-BOSbFf79FVbiBYKshVcSy4qmZgZ5-ODQW0aha8ayyePHr3k6EWJyPuLR54f-9u7lEBqELyFMAjOGMmQt4e8hapsKXDVSdNASMP0BBEHNIWQsZAaeWrqUl-Z7moOmheYX0pU0EdPTCOI2gBDHdHDmVdQKTVkjF6GjPnFzNLbiCw6G_m1KLufKWT2ha9abdSgniS6rXJ72ptiFWrxgfbIsSt2B-_7bIMRn1diOjmJzhpSNLZQOvAJA58EPg39ZPKxdjEdFmnmJdkY2gapzB3SGdJZQzZESpyly5GSXVhKnKVrIb0XS2Nn6XKk8S4sjZ2layHd3lJRidYNvD-IDk3Z67z7R6D_U9Hbgd6JoW7YXQ6U7MFQN-quBfRODHWD7nKg8R4MdWPuWkDXMpRmD3WjqvH_bv-si-YKRglW6u-lT3rhQvQ) late September.
+    * 3n-gnr [anomalies](https://csit.fd.io/comparisons/#eNqNkNEKgjAUhp_GbsLYFmY3XaTeBiG9gMxjSG6usynURc_eptYyCIKx7T__dziHX0MD3EC5C-IkYDFCBQiSg_0H6_1yrGowkz5hZ610ORRdZ93KGVp2L9Q-vVJOjLx1ekBvYqPZhpKQbVb2Rk4fxMO1rLDw7FqGZ4khJeQMTFHYUsKvYanKi2_hLb63jtwqNHUyyia_QqHr-xcS0W0yo4y5qTlzzHI_5JDnEx4P5zVaqAL_yMxShQDzGYOPZUT6oungd0psTGmYvpAtip3bMsoWbWeaGlBP-gnTrnsv) probably explained by native crypto not used on generic.
     * No further [progress](https://github.com/FDio/csit/issues/4045#issuecomment-5329221857) on csit-4045 (WireduardHW crashing more frequently since recent VPP edits).
 8. #topic New tests
     * SFDP NAT in 2610.
