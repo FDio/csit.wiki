@@ -1,6 +1,6 @@
 # CSIT meeting
 
-**The next CSIT meeting is scheduled for Tuesday 03-Nov 2026 15:00-16:00 London time / 07:00-08:00 Pacific Time.**
+**The next CSIT meeting is scheduled for Tuesday 10-Nov 2026 15:00-16:00 London time / 07:00-08:00 Pacific Time.**
 
 Weekly on Tuesday 15:00 Greenwich, London time.
 [FD.io Zoom Meeting room (passcode <remove spaces> '4 1 2 3 2 4')](https://zoom.us/my/fastdata?pwd=Z3Z0UnJyUmRIMlU3eTJLcGF6VEptQT09).
@@ -75,6 +75,13 @@ Proposed topics:
 17. #endmeeting
 
 ## Meeting Minutes
+
+### 2026-11-03
+
+* Meeting ended Tue Nov  3 15:23:35 2026 UTC.  Information about MeetBot at http://wiki.debian.org/MeetBot . (v 0.1.4)
+* Minutes:        http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-11-03-14.51.html
+* Minutes (text): http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-11-03-14.51.txt
+* Log:            http://ircbot.wl.linuxfoundation.org/meetings/fdio-meeting/2026/_fd_io_csit_project_meeting_/fdio-meeting-_fd_io_csit_project_meeting_.2026-11-03-14.51.log.html
 
 ### 2026-10-27
 
