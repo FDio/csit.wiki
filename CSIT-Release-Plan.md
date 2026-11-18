@@ -36,9 +36,13 @@ Report Publish | 2026-11-11 (Rls+14) | CSIT report published for VPP release. On
 
 [rls2610-rc1-2026-10-05.xlsx](https://github.com/user-attachments/files/33044525/rls2610-rc1-2026-10-05.xlsx)
 
+## Failed tests
+
+[failed_test_patterns-2026-11-13.xlsx](https://github.com/user-attachments/files/35009809/failed_test_patterns-2026-11-13.xlsx)
+
 ## rls2610 vs rls2606
 
-
+[comparison_2606_to_2610.xlsx](https://github.com/user-attachments/files/35009788/comparison_2606_to_2610.xlsx)
 
 # CSIT rls2606
 
