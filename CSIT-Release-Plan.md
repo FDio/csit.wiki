@@ -13,8 +13,6 @@ RC2 | 2027-02-10 (RC1+21) | Dry-run testing begins of VPP RC2, performance and f
 CSIT Release | 2027-02-24 (RC2+14) | CSIT release complete. VPP release testing starts. Date aligned with [VPP Formal Release](https://github.com/FDio/vpp/wiki/VPP-Release_Plans-Release_Plan_27.02#release-milestones). Only critical changes (as they usually require re-starting release testing) or changes not affecting results (such as documentation improvements) are accepted in release branch.
 Report Publish | 2027-03-10 (Rls+14) | CSIT report published for VPP release. On master branch, start replacing (or dropping support for) APIs deprecated in the newly released VPP version (as we do not need to run the previous VPP version with newest CSIT code from now on).
 
----
-
 # CSIT rls2610
 
 ## Introduction
