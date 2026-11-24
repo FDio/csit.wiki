@@ -49,7 +49,9 @@ Proposed topics:
     * New issues in master trending, details and tickets after RCA.
 8. #topic New tests
     * SFDP NAT in 2610.
-9. #topic [CSIT-2610 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2610)
+9. #topic CSIT-rls2610
+    * #info RCA
+9. #topic [CSIT-2702 plan](https://github.com/FDio/csit/wiki/CSIT-Release-Plan#csit-rls2702)
 10. #topic Physical Infrastructure
    * [fdio_dc_testbed_specifications](https://csit.fd.io/cdocs/infrastructure/fdio_dc_testbed_specifications/): Intel Xeon ICX/SPR/EMR/GNR, Arm ALT/OCT, Nvidia GRC, AMD Zen2.
    * [Updated LFN FD.io infra support documentation](https://wiki.fd.io/view/Infrastructure_Support).
